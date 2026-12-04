@@ -28,16 +28,31 @@ void triangular_number() {
     (void)tri;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int calm_grove();
-extern "C" void cobalt_delta();
-extern "C" void golden_grove();
+extern "C" void hidden_boulder();
+extern "C" void subtle_crescent();
 
 int main() {
     sum_odds();
     leading_zeros();
     midpoint_value();
     triangular_number();
-    cobalt_delta();
-    golden_grove();
+    bit_flip();
+    arithmetic_sum();
+    hidden_boulder();
+    subtle_crescent();
     return calm_grove();
 }
